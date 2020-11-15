@@ -9,6 +9,8 @@ it generates rendered a page with all the content, SEO tags, and JSON-ld structu
 
 ### Rendered page source for ** HomeComponent **
 
+[home rendered page](https://github.com/ubihacks/fourlead-ssr/blob/master/rederd_page_example/index.html)
+
 ![](https://user-images.githubusercontent.com/18119357/99192525-1fad6600-2795-11eb-9f8d-e988701759f5.png)
 
 But when it came to a component in which we get dynamic content from API ( Dynamic content component in the current app are in jobs module **job-list, job-detail**)
@@ -19,6 +21,8 @@ it generates the page with no dynamic content or SEO tags etc
 ![](https://user-images.githubusercontent.com/18119357/99193156-f7276b00-2798-11eb-98a6-4cadd387cd0d.png)
 
 ### Rendered page source **JobDetailComponent**
+
+[job detail rendered page](https://github.com/ubihacks/fourlead-ssr/blob/master/rederd_page_example/detail/index.html)
 
 ![](https://user-images.githubusercontent.com/18119357/99193173-0e665880-2799-11eb-9cce-e44106cdd0fa.png)
 
