@@ -9,4 +9,4 @@ Example of static content component (**Home**)
 
 Rendered page
 
-https://user-images.githubusercontent.com/18119357/99192525-1fad6600-2795-11eb-9f8d-e988701759f5.png
+![](https://user-images.githubusercontent.com/18119357/99192525-1fad6600-2795-11eb-9f8d-e988701759f5.png)
