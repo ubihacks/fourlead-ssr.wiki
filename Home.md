@@ -1,12 +1,30 @@
 ## SSR issues I need Help In
 
-when I run the app as SSR or Prerender all the component with static data (Static component in the current app are **Home, free-behavior-assessment**)  
-produce the rendered page with all the SEO tags and JSON-ld structure
+when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
+it generates rendered a page with all the content, SEO tags, and JSON-ld structure
 
-Example of static content component (**Home**)
+### Example of static content component (**Home**)
 
 ![](https://user-images.githubusercontent.com/18119357/99192462-ce9d7200-2794-11eb-961a-157cab266a26.png)
 
-Rendered page
+### Rendered page source for ** HomeComponent **
 
 ![](https://user-images.githubusercontent.com/18119357/99192525-1fad6600-2795-11eb-9f8d-e988701759f5.png)
+
+But when it came to a component in which we get dynamic content from API ( Dynamic content component in the current app are in jobs module **job-list, job-detail**)
+it generates the page with no dynamic content or SEO tags etc
+
+### Example of dynamic content (**JobDetailComponent**)
+
+![](https://user-images.githubusercontent.com/18119357/99193156-f7276b00-2798-11eb-98a6-4cadd387cd0d.png)
+
+### Rendered page source **JobDetailComponent**
+
+![](https://user-images.githubusercontent.com/18119357/99193173-0e665880-2799-11eb-9cce-e44106cdd0fa.png)
+
+
+What I want to achieve is to render the full app (statics contents and the content I get from API) on the server-side so that the page can b index on google with dynamic SEO tags and JSON-ld structure 
+
+Kind Regards  
+
+
