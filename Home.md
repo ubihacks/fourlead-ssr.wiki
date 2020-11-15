@@ -1,4 +1,4 @@
-## SSR issues I need Help In
+## Need help in SSR 
 
 when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
 it generates rendered a page with all the content, SEO tags, and JSON-ld structure
