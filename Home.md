@@ -17,6 +17,7 @@ it generates rendered a page with all the content, SEO tags, and JSON-ld structu
 ![](https://user-images.githubusercontent.com/18119357/99192525-1fad6600-2795-11eb-9f8d-e988701759f5.png)
 
 But when it came to a component in which we get dynamic content from API ( Dynamic content component in the current app are in jobs module **job-list, job-detail**)
+
 it generates the page with no dynamic content or SEO tags etc
 
 ### Example of dynamic content (**JobDetailComponent**)
@@ -30,8 +31,8 @@ it generates the page with no dynamic content or SEO tags etc
 ![](https://user-images.githubusercontent.com/18119357/99193173-0e665880-2799-11eb-9cce-e44106cdd0fa.png)
 
 
-What I want to achieve is to render the full app (statics contents and the content I get from API) on the server-side so that the page can b index on google with dynamic SEO tags and JSON-ld structure 
-
+What I want to achieve is to render the full app (include the content from extalnal API) on the server-side so that the page can b index on google with dynamic SEO tags and JSON-ld structure
+ 
 Kind Regards  
 
 
