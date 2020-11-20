@@ -1,5 +1,5 @@
 
-## Need help in dynamic SSR 
+## Need help in dynamic SSR (**Set the dynamic meta tags and JSON-ld from API for google crawl and social share** )
 
 _locally run must be with port:4200 http://localhost:4200  other ports may lead to api cors issue_
 
