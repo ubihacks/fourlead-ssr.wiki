@@ -1,3 +1,10 @@
+## Need help in dynamic SSR (**Set the dynamic meta tags and JSON-ld from API for google crawl and social share** )
+
+_locally run must be with port:4200 http://localhost:4200  other ports may lead to api cors issue_
+
+when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
+it generates rendered a page with all the content, SEO tags, and JSON-ld structure
+
 The component in which we get dynamic content from API ( Component in jobs module **job-list, job-detail**)
 
 it generates the page with no dynamic content or SEO tags etc
