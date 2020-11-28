@@ -1,5 +1,5 @@
 ## Need help in dynamic SSR (**Set the dynamic meta tags and JSON-ld for job details page from API for google crawl and social share** )
-
+run App with:  `npm run dev:ssr`
 _locally run must be with port:4200 http://localhost:4200  other ports may lead to api cors issue_
 
 when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
