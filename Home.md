@@ -7,12 +7,6 @@ it generates rendered a page with all the content in HTML with **SEO tags**, and
 
 **Page meta tags**
 `
-pageTitle = 'Fourlead – A smarter job portal with behavioural assessment ';
-  pageKeywords = 'personality test,Jobs in malaysia,career building. Best job portal in malaysia,LinkedIn,jobs,behaviour assessment,pre employment, company culture,organisation culture,workplace culture,office politics,';
-  pageDescription = 'Fourlead empowers you to make smarter decisions through transparency. Discover jobs that suit your workplace behavioural style. Sign up now for free!';
-
-
-
   constructor(
     private metaTagService: Meta,
     injector: Injector,
@@ -21,12 +15,11 @@ pageTitle = 'Fourlead – A smarter job portal with behavioural assessment ';
     private router: Router
   ) {
     super(injector);
-
     this.seo.generateTags({
-      title: this.pageTitle,
-      description: this.pageDescription,
-      keywords: this.pageKeywords,
-      image: 'assets/images/free-behavour-assessment.png',
+      title: 'pageTitle',
+      description: 'pageDescription',
+      keywords: 'pageKeywords',
+      image: 'image path',
     });
     this.metaTagService.addTags([
       { name: 'robots', content: 'index, follow' },
