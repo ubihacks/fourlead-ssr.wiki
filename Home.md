@@ -6,20 +6,20 @@ when I run the app as SSR or Prerender all the component with static content (St
 it generates rendered a page with all the content in HTML with **SEO tags**, and **JSON-ld** structure
 
 **Page meta tags**
-` pageTitle = 'Title of page';`
- `pageKeywords = 'keyword one,...';`
- `pageDescription = 'discription of page';`
+` pageTitle = 'Title of page';
+ pageKeywords = 'keyword one,...';
+ pageDescription = 'discription of page';`
 
  **Setting tags with my services **
 
- ` constructor(`
-    `private metaTagService: Meta,`
-    `injector: Injector,`
-    `private seo: SeoService,`
-    `private readonly jsonLdService: JsonLdService,`
-    `private router: Router`
-  `) {`
-    `super(injector);`
+ ` constructor(
+    private metaTagService: Meta,
+    injector: Injector,
+    private seo: SeoService,
+    private readonly jsonLdService: JsonLdService,
+    private router: Router`
+  ) {
+    super(injector);`
 
     `this.seo.generateTags({`
       `title: this.pageTitle,`
