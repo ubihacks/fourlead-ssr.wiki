@@ -1,9 +1,45 @@
-## Need help in dynamic SSR (**Set the dynamic meta tags and JSON-ld for job details page from API for google crawl and social share** )
+## Need help in dynamic SSR (**Set the dynamic meta tags and JSON-ld for job detail pages from API for google crawl and social share** )
 run App with:  `npm run dev:ssr`
 _locally run must be with port:4200 http://localhost:4200  other ports may lead to api cors issue_
 
 when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
 it generates rendered a page with all the content in HTML with **SEO tags**, and **JSON-ld** structure
+
+`
+ pageTitle = 'Fourlead – A smarter job portal with behavioural assessment ';
+  pageKeywords = 'personality test,Jobs in malaysia,career building. Best job portal in malaysia,LinkedIn,jobs,behaviour assessment,pre employment, company culture,organisation culture,workplace culture,office politics,';
+  pageDescription = 'Fourlead empowers you to make smarter decisions through transparency. Discover jobs that suit your workplace behavioural style. Sign up now for free!';
+
+
+
+  constructor(
+    private metaTagService: Meta,
+    injector: Injector,
+    private seo: SeoService,
+    private readonly jsonLdService: JsonLdService,
+    private router: Router
+  ) {
+    super(injector);
+
+    this.seo.generateTags({
+      title: this.pageTitle,
+      description: this.pageDescription,
+      keywords: this.pageKeywords,
+      image: 'assets/images/free-behavour-assessment.png',
+    });
+    this.metaTagService.addTags([
+      { name: 'robots', content: 'index, follow' },
+    ]);
+
+    const jsonLdObject = this.jsonLdService.getObject('Website', {
+      name: 'Fourlead',
+      url: 'http://fourlead.com/',
+    });
+    this.jsonLdService.setData(jsonLdObject);
+
+
+  }
+ `
 
 ****But when I set meta tags from the API call in my dynamic routes I got them empty.****
 
