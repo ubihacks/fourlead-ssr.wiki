@@ -7,10 +7,10 @@ it generates rendered a page with all the content in HTML with **SEO tags**, and
 
 **Page meta tags**
 `    this.seo.generateTags({
-      title: 'pageTitle',
-      description: 'pageDescription',
-      keywords: 'pageKeywords',
-      image: 'image path',
+      title: "pageTitle",
+      description: "pageDescription",
+      keywords: "pageKeywords",
+      image: "image path",
     });
     this.metaTagService.addTags([
       { name: 'robots', content: 'index, follow' },
