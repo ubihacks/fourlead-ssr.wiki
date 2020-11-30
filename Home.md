@@ -5,25 +5,22 @@ _locally run must be with port:4200 http://localhost:4200  other ports may lead 
 when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
 it generates rendered a page with all the content in HTML with **SEO tags**, and **JSON-ld** structure
 
-**Page meta tags**
-`    this.seo.generateTags({
-      title: "pageTitle",
-      description: "pageDescription",
-      keywords: "pageKeywords",
-      image: "image path",
-    });
-    this.metaTagService.addTags([
-      { name: 'robots', content: 'index, follow' },
-    ]);
+  `this.seo.generateTags({`
+      `title: this.pageTitle,`
+      `description: this.pageDescription,`
+      `keywords: this.pageKeywords,`
+      `image: 'assets/images/free-behavour-assessment.png',`
+    `});`
+    `this.metaTagService.addTags([`
+      `{ name: 'robots', content: 'index, follow' },`
+    `]);`
 
-    const jsonLdObject = this.jsonLdService.getObject('Website', {
-      name: 'Fourlead',
-      url: 'http://fourlead.com/',
-    });
-    this.jsonLdService.setData(jsonLdObject);
+    `const jsonLdObject = this.jsonLdService.getObject('Website', {`
+      `name: 'Fourlead',`
+      `url: 'http://fourlead.com/',`
+    `});`
+    `this.jsonLdService.setData(jsonLdObject);`
 
-
-  }`
 
 ****But when I set meta tags from the API call in my dynamic routes I got them empty.****
 
