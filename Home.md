@@ -5,16 +5,7 @@ _locally run must be with port:4200 http://localhost:4200  other ports may lead 
 
 when I run the app as SSR or Prerender all the component with static content (Static component in the current app are **Home, free-behavior-assessment**)  
 it generates rendered a page with all the content in HTML with **SEO tags**, and **JSON-ld** structure
-` constructor(
-    private metaTagService: Meta,
-    injector: Injector,
-    private seo: SeoService,
-    private readonly jsonLdService: JsonLdService,
-    private router: Router
-  ) {
-    super(injector);
-
-    this.seo.generateTags({
+`     this.seo.generateTags({
       title: this.pageTitle,
       description: this.pageDescription,
       keywords: this.pageKeywords,
