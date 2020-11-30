@@ -6,8 +6,7 @@ when I run the app as SSR or Prerender all the component with static content (St
 it generates rendered a page with all the content in HTML with **SEO tags**, and **JSON-ld** structure
 
 **Page meta tags**
-`
-  constructor(
+` constructor(
     private metaTagService: Meta,
     injector: Injector,
     private seo: SeoService,
@@ -32,8 +31,7 @@ it generates rendered a page with all the content in HTML with **SEO tags**, and
     this.jsonLdService.setData(jsonLdObject);
 
 
-  }
-`
+  }`
 
 ****But when I set meta tags from the API call in my dynamic routes I got them empty.****
 
